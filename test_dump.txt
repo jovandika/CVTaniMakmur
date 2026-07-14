@@ -1,0 +1,35 @@
+Array
+(
+    [0] => Array
+        (
+            [id] => 28
+            [no_invoice] => TM/01-INV/07/26
+            [pengguna_id] => 4
+            [total_tagihan] => 4500000.00
+            [tipe_pembayaran] => dp
+            [jenis_pesanan] => ready_stock
+            [status_pesanan] => menunggu_verifikasi
+            [keterangan_tambahan] => Tipe: Ready Stock
+            [tanggal_pesan] => 2026-07-02 10:41:15
+            [jumlah_bayar] => 4500000.00
+            [nama_pelanggan] => Jovandika Arthur Madani
+            [nama_perusahaan] => PT.Maju Bersama
+            [detail] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 28
+                            [pesanan_id] => 28
+                            [produk_id] => 4
+                            [kuantitas] => 100
+                            [harga_satuan] => 45000.00
+                            [subtotal] => 4500000.00
+                            [nama_karung] => Karung Jumbo Bag 1000 Kg (1 Ton)
+                            [gambar] => jumbo_bag.png
+                        )
+
+                )
+
+        )
+
+)

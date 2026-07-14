@@ -1,0 +1,242 @@
+/* =========================================================
+   ULTIMATE ABSTRACT SPLIT CARD (PREMIUM ENTERPRISE)
+========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --brand-green: #115e3b;
+    --brand-green-dark: #064e3b;
+    --brand-green-light: #dcfce3;
+    --brand-accent: #f59e0b;
+}
+
+body.admin-auth-body {
+    background-color: #f8fafc;
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(17, 94, 59, 0.04) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(245, 158, 11, 0.04) 0px, transparent 50%);
+    font-family: 'Inter', sans-serif;
+    color: #334155;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 2rem;
+}
+
+.admin-auth-wrapper {
+    width: 100%;
+    max-width: 800px; /* Reduced from 900px to perfectly balanced size */
+    z-index: 1;
+}
+
+.admin-auth-card {
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 25px 50px -12px rgba(17, 94, 59, 0.15), 0 0 0 1px rgba(0,0,0,0.02);
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+    min-height: auto; /* Let content dictate height, remove min-height */
+}
+
+/* =========================================================
+   LEFT SIDE: Abstract Premium Vector Design
+========================================================= */
+.admin-card-left {
+    flex: 1;
+    background: linear-gradient(145deg, var(--brand-green) 0%, var(--brand-green-dark) 100%);
+    position: relative;
+    padding: 2.5rem; /* Reduced from 3rem */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Beautiful Abstract Geometry */
+.admin-card-left::before {
+    content: '';
+    position: absolute;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0) 100%);
+    top: -200px; left: -200px;
+    border: 1px solid rgba(255,255,255,0.05);
+    backdrop-filter: blur(5px);
+}
+.admin-card-left::after {
+    content: '';
+    position: absolute;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(245,158,11,0.15) 0%, rgba(245,158,11,0) 100%);
+    bottom: -150px; right: -150px;
+    border: 1px solid rgba(255,255,255,0.05);
+    backdrop-filter: blur(5px);
+}
+.left-decorative-circle {
+    position: absolute;
+    width: 250px; height: 250px;
+    border-radius: 50%;
+    border: 2px dashed rgba(255,255,255,0.1);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    animation: rotateSlowly 60s linear infinite;
+}
+@keyframes rotateSlowly {
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.left-content {
+    position: relative;
+    z-index: 10;
+    color: white;
+}
+
+.admin-brand-badge {
+    display: inline-flex;
+    align-items: center;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 0.4rem 0.8rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 1.5rem;
+}
+.admin-brand-badge i {
+    color: var(--brand-accent);
+    margin-right: 0.5rem;
+}
+
+/* =========================================================
+   RIGHT SIDE: The Form
+========================================================= */
+.admin-card-right {
+    flex: 1.1;
+    padding: 2.5rem 3rem; /* Reduced from 3rem 3.5rem */
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+@media (max-width: 992px) {
+    .admin-auth-card { flex-direction: column; max-width: 480px; }
+    .admin-card-left { display: none; }
+    .admin-card-right { padding: 2.5rem 2rem; }
+}
+
+.admin-logo-box {
+    width: 60px; height: 60px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+}
+.admin-logo-box img { height: 35px; object-fit: contain; }
+
+.admin-auth-title {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.5px;
+}
+.admin-auth-subtitle {
+    font-size: 1rem;
+    color: #64748b;
+    font-weight: 500;
+    margin-bottom: 2.5rem;
+}
+
+.admin-form-group { margin-bottom: 1.5rem; }
+.admin-form-label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #475569;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.admin-input-wrapper { position: relative; }
+.admin-input-icon {
+    position: absolute;
+    top: 50%; transform: translateY(-50%);
+    left: 1.25rem;
+    color: #94a3b8;
+    transition: color 0.3s;
+    font-size: 1.1rem;
+}
+
+.admin-form-control {
+    width: 100%;
+    padding: 1rem 1rem 1rem 3.25rem;
+    font-size: 1rem;
+    color: #0f172a;
+    background-color: #f8fafc;
+    border: 2px solid transparent;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    font-weight: 500;
+}
+.admin-form-control:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: var(--brand-green);
+    box-shadow: 0 10px 20px -5px rgba(17, 94, 59, 0.15);
+}
+.admin-form-control:focus + .admin-input-icon { color: var(--brand-green); }
+.admin-form-control::placeholder { color: #cbd5e1; font-weight: 400; }
+
+.admin-btn-submit {
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(135deg, var(--brand-green) 0%, var(--brand-green-dark) 100%);
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    box-shadow: 0 10px 20px -5px rgba(17, 94, 59, 0.4);
+    display: flex; justify-content: center; align-items: center;
+}
+.admin-btn-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px -5px rgba(17, 94, 59, 0.5);
+}
+
+.admin-auth-link {
+    color: var(--brand-green);
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+.admin-auth-link:hover { color: var(--brand-green-dark); text-decoration: underline; }
+
+.admin-alert {
+    padding: 1rem 1.25rem;
+    border-radius: 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+}
+.admin-alert i { margin-right: 0.75rem; font-size: 1.2rem; }
+.admin-alert-error { background-color: #fef2f2; color: #b91c1c; }
+.admin-alert-success { background-color: #f0fdf4; color: #15803d; }
